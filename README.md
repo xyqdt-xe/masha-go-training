@@ -1,0 +1,1 @@
+# masha-go-training
